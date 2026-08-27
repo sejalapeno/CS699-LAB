@@ -1,0 +1,8 @@
+file students.csv exists. Find the info below: 
+Total no. of lines: 
+11 students.csv
+Number of students in CSE: 
+4
+Number of students in EE: 
+3
+Analysis completed

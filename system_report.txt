@@ -1,0 +1,27 @@
+-----SYSTEM REPORT-----
+Date and Time : Tue Aug 18 06:40:04 UTC 2026
+Logged in User : sejal
+Hostname : DESKTOP-7M2793K
+Working directory: /home/sejal/cs699_scripts
+Available disk space:
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.9G     0  3.9G   0% /usr/lib/modules/6.18.33.2-microsoft-standard-WSL2
+none            3.9G  4.0K  3.9G   1% /mnt/wsl
+drivers         476G  263G  214G  56% /usr/lib/wsl/drivers
+/dev/sdd       1007G   29G  927G   4% /
+none            3.9G   44K  3.9G   1% /mnt/wslg
+none            3.9G     0  3.9G   0% /usr/lib/wsl/lib
+rootfs          3.9G  2.8M  3.9G   1% /init
+none            3.9G  528K  3.9G   1% /run
+none            3.9G     0  3.9G   0% /run/lock
+none            3.9G     0  3.9G   0% /run/shm
+none            3.9G   80K  3.9G   1% /mnt/wslg/versions.txt
+none            3.9G   80K  3.9G   1% /mnt/wslg/doc
+C:\             476G  263G  214G  56% /mnt/c
+D:\             477G   35G  443G   8% /mnt/d
+tmpfs           785M   20K  785M   1% /run/user/1000
+Available memory: 
+               total        used        free      shared  buff/cache   available
+Mem:           7.7Gi       622Mi       6.7Gi       3.5Mi       518Mi       7.1Gi
+Swap:          2.0Gi        24Ki       2.0Gi
+System Uptime:  06:40:04 up 1 day,  9:13,  1 user,  load average: 0.00, 0.00, 0.00

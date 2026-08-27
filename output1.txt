@@ -1,0 +1,23 @@
+Project directory exists
+total number of files inside the project:  
+15
+total disk usage of the project:
+14G	/home/sejal/projects/geocoding-rnd
+all files sorted by modification time:
+total 3296
+-rw-r--r-- 1 sejal sejal     909 Aug 13 10:48 test_llm.py
+-rw-r--r-- 1 sejal sejal    1313 Aug 13 10:58 mini_geo.py
+drwxr-xr-x 6 sejal sejal    4096 Aug 16 23:05 venv
+drwxr-xr-x 4 sejal sejal    4096 Aug 17 04:54 unsloth_compiled_cache
+drwxr-xr-x 5 sejal sejal    4096 Aug 17 05:31 geocode-data
+-rw-r--r-- 1 sejal sejal   11358 Aug 17 05:48 osm_coords_sample.json
+-rw-r--r-- 1 sejal sejal    3918 Aug 17 06:26 prompts.py
+-rw-r--r-- 1 sejal sejal    1257 Aug 17 06:31 run_offshelf_local.py
+drwxr-xr-x 2 sejal sejal    4096 Aug 17 06:32 __pycache__
+drwxr-xr-x 2 sejal sejal  348160 Aug 17 09:06 cache
+-rw-r--r-- 1 sejal sejal  728238 Aug 17 09:06 osm_coords_cache.json
+-rw-r--r-- 1 sejal sejal 2235819 Aug 17 09:06 osm_coords_full.json
+-rw-r--r-- 1 sejal sejal    3488 Aug 17 09:06 fetch_log.txt
+-rw-r--r-- 1 sejal sejal    1136 Aug 17 17:40 inspect_data.py
+-rw-r--r-- 1 sejal sejal    3434 Aug 17 17:46 fetch_osm_coords.py
+Analysis Completed!
